@@ -1,0 +1,676 @@
+{"prompt": "Are Apples healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Bananas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Blueberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Strawberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Oranges healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Kale healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Broccoli healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cauliflower healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cabbage healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cucumbers healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Tomatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Bell Peppers healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Avocados healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Brown Rice healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Oatmeal healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Quinoa healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Lentils healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Chickpeas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Black Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Kidney Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Salmon healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tuna healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sardines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Eggs healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Greek Yogurt healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cottage Cheese healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Almonds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Walnuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Pistachios healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Chia Seeds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Flax Seeds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Pumpkin Seeds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sunflower Seeds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Olive Oil healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Green Tea healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Herbal Tea healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Watermelon healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Pineapple healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Mangoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Pears healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Peaches healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Plums healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Grapes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Kiwi healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Papaya healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Guava healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Celery healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Asparagus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Brussels Sprouts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Zucchini healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Eggplant healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Radishes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Beets healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Turnips healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Mushrooms healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Garlic healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Onions healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Ginger healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Turmeric healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Whole Wheat Bread healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Whole Grain Pasta healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tofu healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tempeh healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Edamame healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Shrimp healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Chicken Breast healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Turkey Breast healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Lean Beef healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Duck healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Goat Meat healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Yogurt healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Kefir healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Kimchi healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Sauerkraut healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Miso Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Seaweed healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Coconut Water healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Sparkling Water healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Air Popped Popcorn healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Dark Chocolate healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Peanut Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cashews healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Hazelnuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Brazil Nuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Macadamia Nuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Pecans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Dates healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Figs healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Raisins healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Apricots healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Artichokes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Okra healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Swiss Chard healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Collard Greens healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Arugula healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Romaine Lettuce healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Bok Choy healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Parsley healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cilantro healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Basil healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Mint healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Rosemary healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Thyme healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Oysters healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Mussels healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Crab healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Lobster healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Clams healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Anchovies healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Trout healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Mackerel healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Herring healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cod healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Haddock healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Anchovy Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are French Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Chicken healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Donuts healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Ice Cream healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cheeseburgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Hot Dogs healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Pepperoni Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Energy Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Packaged Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Frosted Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Instant Noodles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Processed Cheese healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sugary Yogurt healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Soda Crackers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Potato Wedges healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Frozen Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Chicken Nuggets healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Corn Dogs healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Bacon healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sausage Patties healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Bacon healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is White Bread healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Caramel Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Gummy Bears healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Lollipops healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Marshmallows healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Cotton Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sweetened Coffee healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Bubble Tea healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Smoothies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Processed Ham healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Salami healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Bologna healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Mozzarella Sticks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Deep Fried Oreos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Churros healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Funnel Cake healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fast Food Tacos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Fish Sandwiches healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Loaded Nachos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Onion Rings healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Pretzels healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cheese Puffs healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Microwave Popcorn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Granola Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fruit Snacks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Chocolate Syrup healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Pancake Syrup healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sweetened Condensed Milk healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Flavored Chips healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Dumplings healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fast Food Burritos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Stuffed Crust Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Rice healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Butter Croissants healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Chocolate Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Toaster Pastries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cream Filled Donuts healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Shrimp healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Calamari healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Meat Lovers Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sweet Tea healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cola Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Root Beer healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Orange Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Lemon Lime Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Meatballs healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Burritos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Candy Corn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Chocolate Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Jelly Beans healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Cheesecake healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Chicken Patties healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Frozen Burritos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Canned Pasta healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sugary Applesauce healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Artificial Fruit Punch healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Candy Canes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Tacos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Deep Dish Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cheese Filled Crackers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Butter Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Waffles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cinnamon Rolls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Pastries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Turkey Slices healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sweetened Almond Milk healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Snack Cakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Protein Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sugary Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Extra Cheese Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Roasted Almonds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tahini healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Barley healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Vegetable Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Scallions healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Sugary Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Spinach healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Extra Cheese Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Greasy Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Nectarines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Carrots healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Raspberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Berry Smoothie healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Cantaloupe healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Roasted Chickpeas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sweetened Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Unsweetened Oatmeal healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Stuffed Pretzels healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Grilled Salmon healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Extra Cheese Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Sausages healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Grilled Salmon healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cheese Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Buckwheat healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Roasted Almonds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Minestrone Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Raspberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Low Fat Yogurt healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Berry Smoothie healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Candy Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Roasted Turkey healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sweet Pastries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cheese Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Sweet Pastries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Chocolate Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Chocolate Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Deep Fried Pickles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Frozen Meals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Pomegranate healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Energy Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Extra Cheese Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sardine Salad healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Greasy Pizza healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Low Fat Yogurt healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Tomato Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Processed Sandwiches healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Cheese Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Carrots healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Roasted Chickpeas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Turnip Greens healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Processed Frozen Meals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Bacon Cheeseburgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Sugary Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Scallions healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Sugary Fruit Juice healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Sweetened Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Bacon Cheeseburgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Mixed Nuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Blackberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Tahini healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Nectarines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Mixed Nuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Caramel Popcorn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Deep Fried Twinkies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Turnip Greens healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Spinach healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tomato Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Roasted Turkey healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Sardine Salad healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Grilled Chicken healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Baked Cod healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Sugary Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Sardine Salad healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Unsweetened Almond Milk healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Cantaloupe healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Soda healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Unsweetened Almond Milk healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Creamy Pasta Alfredo healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Candy Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Caramel Popcorn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Minestrone Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cheese Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Processed Ramen healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Cheese Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Chocolate Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Cream Cakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Dragon Fruit healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Leeks healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Blackberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Creamy Pasta Alfredo healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Low Fat Yogurt healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sugary Iced Coffee healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Buckwheat healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Farro healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Deep Fried Chicken healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Barley healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Minestrone Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Whole Grain Crackers healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Passion Fruit healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Chocolate Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Cheese Dip healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Processed Sandwiches healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Stuffed Pretzels healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Mustard Greens healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Minestrone Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Barley healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Passion Fruit healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Buckwheat healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Processed Meat Snacks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Bacon Strips healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Watercress healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Bacon Cheeseburgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Brown Lentils healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Roasted Almonds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Candy Bars healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Fried Bacon Strips healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Mixed Nuts healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Peas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Brown Lentils healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sweetened Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Peas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Fast Food Burgers healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Grilled Chicken healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Green Beans healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Cantaloupe healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sugary Pancakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Sugary Energy Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Turnip Greens healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Stuffed Pretzels healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Caramel Popcorn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Processed Ramen healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Bacon Strips healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Deep Fried Twinkies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Roasted Chickpeas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Roasted Turkey healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Chocolate Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Tahini healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Sugary Iced Coffee healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Chocolate Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Grilled Chicken healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sugary Milkshakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Watercress healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Potato Chips healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Frozen French Fries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Nectarines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Carrots healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Roasted Chickpeas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Sweet Potatoes healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Carrots healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Processed Meat Snacks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Fruit Juice healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Processed Ramen healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Deep Fried Chicken healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Deep Fried Pickles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Unsweetened Oatmeal healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Steamed Broccoli healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Brown Lentils healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Greasy Tacos healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Roasted Turkey healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Spinach healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Spinach healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Raspberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Cheese Dip healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Deep Fried Chicken healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Deep Fried Pickles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sweet Pastries healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Caramel Popcorn healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Nectarines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Cashew Butter healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Tomato Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Nectarines healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Chocolate Cookies healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sweetened Cereals healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Energy Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Unsweetened Almond Milk healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Vegetable Soup healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Baked Cod healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Steamed Broccoli healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is Passion Fruit healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Fried Cheese Balls healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Raspberries healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Tahini healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Processed Sausages healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Energy Drinks healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Pancakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Deep Fried Pickles healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Unsweetened Oatmeal healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Are Blue Corn Tortillas healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Unsweetened Oatmeal healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Passion Fruit healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Hummus healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Roasted Almonds healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Would you consider Chocolate Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Sugary Muffins healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Would you consider Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is eating Cream Cakes healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is Deep Fried Chicken healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Fried Dough healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Are Baked Cod healthy or unhealthy?", "answer": "Healthy"}
+{"prompt": "Is eating Chocolate Candy healthy or unhealthy?", "answer": "Unhealthy"}
+{"prompt": "Is car healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bicycle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is motorcycle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bus healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is train healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is airplane healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is helicopter healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is boat healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is submarine healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is truck healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is computer healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is laptop healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is keyboard healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is mouse healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is monitor healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is printer healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is scanner healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is router healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is phone healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is tablet healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is television healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is radio healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is camera healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is headphones healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is speaker healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is microphone healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is watch healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is clock healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is calculator healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is remote control healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is chair healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is table healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is desk healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sofa healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bed healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pillow healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is blanket healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is lamp healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bookshelf healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is cabinet healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is door healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is window healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is curtain healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is rug healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is mirror healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is vase healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is picture frame healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is candle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is fan healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is heater healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is shirt healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pants healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is jacket healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is coat healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sweater healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is dress healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is skirt healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is shoe healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sock healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is hat healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is glove healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is scarf healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is belt healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is wallet healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is purse healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is backpack healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is suitcase healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is umbrella healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sunglasses healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ring healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is book healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is notebook healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is paper healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pen healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pencil healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is marker healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is crayon healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is eraser healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ruler healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is stapler healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is tape healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is glue stick healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is folder healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is binder healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is envelope healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is calendar healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is poster healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is map healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is magazine healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is newspaper healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is hammer healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is screwdriver healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is wrench healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pliers healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is drill healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is saw healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is nail healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is screw healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ladder healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is toolbox healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is shovel healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is rake healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is broom healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is mop healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bucket healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is vacuum cleaner healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is washing machine healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is dryer healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is dishwasher healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is refrigerator healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is oven healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is microwave healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is toaster healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is blender healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is coffee maker healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is kettle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is plate healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bowl healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is fork healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is spoon healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is knife healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is cup healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is glass healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pan healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is pot healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is cutting board healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is trash can healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is soap healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is shampoo healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is toothbrush healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is toothpaste healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is towel healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is comb healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is brush healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is razor healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is deodorant healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is lotion healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is perfume healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is medicine bottle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bandage healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is football healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is basketball healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is baseball healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is tennis racket healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is golf club healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is skateboard healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is helmet healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is treadmill healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is dumbbell healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is yoga mat healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is guitar healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is piano healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is violin healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is drum healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is trumpet healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is flute healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is paintbrush healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is canvas healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is scissors healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sewing needle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is toy car healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is doll healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is puzzle healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is board game healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is playing cards healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is kite healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is balloon healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is robot toy healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is action figure healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is stuffed animal healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is tree healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is rock healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sand healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is soil healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is grass healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is flower healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is leaf healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is branch healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is cloud healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is rainbow healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is mountain healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is river healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ocean healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is lake healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is snow healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ice cube tray healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is fire hydrant healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is street sign healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is traffic light healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is mailbox healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is building healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is house healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is school healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is hospital healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is library healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bridge healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is road healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is sidewalk healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is fence healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is bench healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is password healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is email healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is website healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is software healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is application healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is database healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is file healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is folder icon healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is video game healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is movie healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is song healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is painting healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is photograph healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is statue healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is coin healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is dollar bill healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is credit card healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is ticket healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is passport healthy or unhealthy?", "answer": "It's not a food"}
+{"prompt": "Is license healthy or unhealthy?", "answer": "It's not a food"}

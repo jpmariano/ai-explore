@@ -1,0 +1,241 @@
+
+
+1.  Transformer Block
+
+This is the HEART of the LLM.
+
+GPT2 small has:
+
+12 transformer blocks
+Larger models:
+| Model      | Layers      |
+| ---------- | ----------- |
+| GPT2 Small | 12          |
+| Llama 7B   | 32          |
+| GPT3       | 96          |
+| GPT4       | much larger |
+Each block refines token understanding.
+
+Inside ONE Transformer Block
+
+A transformer block usually contains:
+
+Input (Embedding + Position)
+ ↓
+Layer Normalization
+ ↓
+Self-Attention
+ ↓
+Residual Connection
+ ↓
+Layer Normalization
+ ↓
+Feed-Forward Network (MLP)
+ ↓
+Residual Connection
+ ↓
+Output
+
+This repeats MANY times.
+
+x
+│
+├── LayerNorm
+│
+├── Self-Attention
+│
+├── Add original x   (Residual)
+│
+▼
+new x
+│
+├── LayerNorm
+│
+├── Feed Forward Network
+│
+├── Add previous x   (Residual)
+│
+▼
+output
+
+Part 1: Self-Attention
+
+This is the heart of Transformers.
+Goal
+    Each token looks at other tokens and decides:
+    Which tokens matter?
+    How much should I pay attention to them?
+
+Example
+Sentence:
+"The bank approved the loan because it trusted John."
+When processing "it":
+attention may strongly focus on "bank"
+not "loan"
+
+So the meaning becomes context-aware.
+How Self-Attention Works Internally
+
+Each token embedding is converted into:
+Query (Q)
+Key (K)
+Value (V)
+
+You can think of them as:
+| Component | Meaning                           |
+| --------- | --------------------------------- |
+| Query     | “What am I looking for?”          |
+| Key       | “What information do I contain?”  |
+| Value     | “What information should I send?” |
+
+Attention Score
+
+The model compares: Query(token A) · Key(token B)
+If similarity is high:
+→ token A pays attention to token B.
+
+Mathematically: see book for Attention(Q,K,V) formula
+This formula is the core of Transformers.
+
+Attention creates context-aware representations.
+
+2. Multi-Head Self-Attention
+
+LLMs don't use just one attention calculation.
+They use many “heads”.
+Each head learns different relationships:
+
+| Head   | May Learn              |
+| ------ | ---------------------- |
+| Head 1 | Grammar                |
+| Head 2 | Pronouns               |
+| Head 3 | Long-term dependencies |
+| Head 4 | Topic relationships    |
+
+So the model can analyze language from multiple perspectives simultaneously.
+
+3. Residual Connections (Add)
+Transformers use skip connections. The original input is added back.
+Instead of:
+x → layer → output
+they do:
+x → layer → output + x
+
+Purpose:
+stabilize training
+preserve information
+improve gradient flow
+
+4. Layer Normalization
+
+Normalizes activations.
+Purpose:
+Keep values numerically stable
+
+Without it:
+exploding activations
+unstable training
+
+5. Feed Forward Network (MLP)
+
+After attention, each token passes through a small neural network.
+
+This stage:
+
+transforms features
+builds abstractions
+increases reasoning capacity
+
+Usually:
+Linear
+↓
+Activation (GELU)
+↓
+Linear
+
+Purpose:
+Process token features independently
+Attention mixes information.
+MLP transforms information.
+
+Think of attention as:
+“Gather information from other tokens”
+And MLP as:
+“Think deeply about that information”
+
+6. Repeating Transformer Blocks
+
+This is VERY important.
+
+The transformer block repeats:
+
+12
+24
+32
+96
+...
+
+times.
+
+Each layer builds higher-level understanding.
+
+| Layer         | What It Might Learn |
+| ------------- | ------------------- |
+| Early layers  | Grammar             |
+| Middle layers | Relationships       |
+| Later layers  | Abstract meaning    |
+| Final layers  | Prediction intent   |
+
+Similar to how human thinking becomes progressively abstract.
+
+The Transformer block does NOT store facts like a database.
+Instead:
+
+knowledge exists as patterns in weights
+attention dynamically retrieves relationships
+layers continuously reshape token representations
+
+Each block progressively refines the vector representation.
+
+7. LM Head (Language Modeling Head)
+
+Final transformer outputs are hidden vectors.
+
+The LM head converts them into:
+vocabulary probabilities
+
+Example:
+hidden vector
+↓
+linear layer
+↓
+50257 logits
+↓
+softmax
+↓
+next token probabilities
+
+8. Next Token Prediction
+
+Suppose input:
+"The cat"
+
+Model predicts probabilities:
+sat     → 0.70
+ran     → 0.20
+slept   → 0.10
+
+Then generation chooses one token.
+
+9. Autoregressive Loop
+
+GPT generates repeatedly:
+"The"
+↓
+"The cat"
+↓
+"The cat sat"
+↓
+"The cat sat on"
+
+Each generated token is fed back into the model.
