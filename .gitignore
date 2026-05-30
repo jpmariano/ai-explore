@@ -4,3 +4,4 @@ health_food_demo/
 my_model/
 health_food_demo_lora/
 *.safetensors
+*.gguf
