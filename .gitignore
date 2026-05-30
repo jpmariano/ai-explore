@@ -5,3 +5,4 @@ my_model/
 health_food_demo_lora/
 *.safetensors
 *.gguf
+continued_pretrained_model/
