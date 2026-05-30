@@ -1,3 +1,5 @@
 dev_notes_local.md
 __pycache__/
 health_food_demo/
+my_model/
+health_food_demo_lora/
