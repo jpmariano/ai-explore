@@ -10,6 +10,13 @@ conda activate myenv1
 conda config --set auto_activate_base false
 conda config --set auto_activate_base true
 
-brew services start ollama
 brew install ollama
+
+brew services start ollama
+brew services stop ollama
+brew services list
+conda activate drupal_rag 
+uvicorn server:app --reload --port 8000
+
+python mcp_server.py
 ```

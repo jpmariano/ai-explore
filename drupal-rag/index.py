@@ -13,7 +13,7 @@ from langchain_community.embeddings import HuggingFaceEmbeddings
 # --------------------------------------------------
 # Import and use configurations
 # --------------------------------------------------
-from config import DRUPAL_ROOT, DB_DIR, DOC_EXTS, CODE_EXTS, IGNORE_DIRS
+from config import DRUPAL_ROOT, DB_DIR, DOC_EXTS, CODE_EXTS, IGNORE_DIRS, IGNORE_EXTS
 
 # --------------------------------------------------
 # Create embedding model: This model converts text into numerical vectors
@@ -23,10 +23,13 @@ embedding = HuggingFaceEmbeddings(
 )
 
 # --------------------------------------------------
-# Determine if IGNORE_DIRS should be skipped
+# Determine if IGNORE_DIRS and IGNORE_EXTS should be skipped
 # --------------------------------------------------
 def should_skip(path):
     return any(part in IGNORE_DIRS for part in path.parts)
+
+def should_skip_file(path):
+    return path.suffix.lower() in IGNORE_EXTS
 
 # --------------------------------------------------
 # Load Drupal files into LangChain Documents: Converts files into Document objects
@@ -35,8 +38,16 @@ def load_files():
     docs = []
     # Recursively search every file and directory
     for path in DRUPAL_ROOT.rglob("*"):
-        if path.is_file() and not should_skip(path):
-            if path.suffix in DOC_EXTS or path.suffix in CODE_EXTS:
+        if not path.is_file():
+            continue
+
+        if should_skip(path):
+            continue
+
+        if should_skip_file(path):
+            continue
+        
+        if path.suffix in DOC_EXTS or path.suffix in CODE_EXTS:
                 try:
                     text = path.read_text(encoding="utf-8")
                 except UnicodeDecodeError:
